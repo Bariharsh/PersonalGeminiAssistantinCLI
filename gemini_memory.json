@@ -1,0 +1,16 @@
+{
+  "user_profile": {},
+  "recent_conversations": [
+    {
+      "timestamp": "2025-11-02 17:32:44",
+      "role": "user",
+      "content": "hello who are you"
+    },
+    {
+      "timestamp": "2025-11-02 17:32:44",
+      "role": "assistant",
+      "content": "❌ Error communicating with Gemini: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+    }
+  ],
+  "last_updated": "2025-11-02T17:32:54.999423"
+}
